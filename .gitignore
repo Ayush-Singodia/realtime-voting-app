@@ -1,0 +1,16 @@
+# Node modules folder (huge, auto-generated)
+node_modules/
+
+# Production build folder (generated)
+build/
+
+# Environment variables file (sensitive)
+.env
+
+# Mac system file
+.DS_Store
+
+# Optional: log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
